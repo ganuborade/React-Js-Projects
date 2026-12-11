@@ -1,4 +1,5 @@
 import Audio from "./Audio";
+import Audio2 from "./Audio2";
 import Login from "./Login";
 
 
@@ -8,7 +9,7 @@ const App = () => {
       <Login/>
       <br/>
       <hr/>
-      <Audio/>
+      <Audio2/>
     </>
   );
 };
